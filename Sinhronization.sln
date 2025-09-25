@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36109.1 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "1.Interrupt", "Sinhronization\1.Interrupt.csproj", "{9718B789-B4D8-43F7-AA2A-62BE9CB7694A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "2.Abort_Framework", "2.Abort_Framework\2.Abort_Framework.csproj", "{A0A25FA9-D1A9-406B-86EC-2CCB23EAA1CA}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{9718B789-B4D8-43F7-AA2A-62BE9CB7694A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9718B789-B4D8-43F7-AA2A-62BE9CB7694A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9718B789-B4D8-43F7-AA2A-62BE9CB7694A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9718B789-B4D8-43F7-AA2A-62BE9CB7694A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A0A25FA9-D1A9-406B-86EC-2CCB23EAA1CA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A0A25FA9-D1A9-406B-86EC-2CCB23EAA1CA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A0A25FA9-D1A9-406B-86EC-2CCB23EAA1CA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A0A25FA9-D1A9-406B-86EC-2CCB23EAA1CA}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {8277FC8A-F84C-4566-953F-D0208FE06007}
+	EndGlobalSection
+EndGlobal
